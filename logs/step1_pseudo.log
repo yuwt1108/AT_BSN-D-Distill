@@ -1,0 +1,10 @@
+Loaded ATBSN_D teacher on NVIDIA GeForce RTX 3090
+[Teacher Sanity Check] ATBSN_D SIDD Val (1280 imgs): PSNR = 37.85 dB (11.5s)
+[ATBSN_D Pseudo-GT] 40/320 done (82.5s, 2.06s/img)
+[ATBSN_D Pseudo-GT] 80/320 done (151.6s, 1.90s/img)
+[ATBSN_D Pseudo-GT] 120/320 done (221.3s, 1.84s/img)
+[ATBSN_D Pseudo-GT] 160/320 done (292.8s, 1.83s/img)
+[ATBSN_D Pseudo-GT] 200/320 done (363.5s, 1.82s/img)
+[ATBSN_D Pseudo-GT] 240/320 done (432.4s, 1.80s/img)
+[ATBSN_D Pseudo-GT] 280/320 done (503.8s, 1.80s/img)
+[ATBSN_D Pseudo-GT] 320/320 done (570.0s, 1.78s/img)

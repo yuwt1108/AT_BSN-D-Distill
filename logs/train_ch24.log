@@ -1,0 +1,41 @@
+[ch=24] Matched 320 (noisy, ATBSN_D pseudo_gt) pairs
+Cached 10240 patch pairs (288x288, 4.75 GB) in 70.2s
+Student FastUNet5(mid_ch=24, params=252,675) on NVIDIA GeForce RTX 3090
+[ch=24] Epoch 001/150 | lr=5.00e-04 | loss=0.02166 | SIDD Val PSNR=32.24 dB SSIM=0.7193 | best=32.24 | 20.0s *BEST*
+[ch=24] Epoch 002/150 | lr=5.00e-04 | loss=0.01129 | SIDD Val PSNR=34.35 dB SSIM=0.8116 | best=34.35 | 16.9s *BEST*
+[ch=24] Epoch 003/150 | lr=5.00e-04 | loss=0.00860 | SIDD Val PSNR=35.74 dB SSIM=0.8566 | best=35.74 | 17.0s *BEST*
+[ch=24] Epoch 004/150 | lr=4.99e-04 | loss=0.00702 | SIDD Val PSNR=36.04 dB SSIM=0.8763 | best=36.04 | 17.0s *BEST*
+[ch=24] Epoch 005/150 | lr=4.99e-04 | loss=0.00619 | SIDD Val PSNR=36.12 dB SSIM=0.8842 | best=36.12 | 17.0s *BEST*
+[ch=24] Epoch 006/150 | lr=4.98e-04 | loss=0.00569 | SIDD Val PSNR=36.58 dB SSIM=0.8899 | best=36.58 | 17.0s *BEST*
+[ch=24] Epoch 007/150 | lr=4.97e-04 | loss=0.00527 | SIDD Val PSNR=36.97 dB SSIM=0.8938 | best=36.97 | 17.1s *BEST*
+[ch=24] Epoch 008/150 | lr=4.97e-04 | loss=0.00504 | SIDD Val PSNR=37.01 dB SSIM=0.8941 | best=37.01 | 17.1s *BEST*
+[ch=24] Epoch 009/150 | lr=4.96e-04 | loss=0.00485 | SIDD Val PSNR=37.19 dB SSIM=0.8972 | best=37.19 | 17.2s *BEST*
+[ch=24] Epoch 010/150 | lr=4.95e-04 | loss=0.00465 | SIDD Val PSNR=37.24 dB SSIM=0.8964 | best=37.24 | 17.2s *BEST*
+[ch=24] Epoch 014/150 | lr=4.89e-04 | loss=0.00425 | SIDD Val PSNR=37.25 dB SSIM=0.8978 | best=37.25 | 17.3s *BEST*
+[ch=24] Epoch 018/150 | lr=4.82e-04 | loss=0.00401 | SIDD Val PSNR=37.34 dB SSIM=0.8996 | best=37.34 | 17.2s *BEST*
+[ch=24] Epoch 020/150 | lr=4.78e-04 | loss=0.00388 | SIDD Val PSNR=37.21 dB SSIM=0.8982 | best=37.34 | 17.2s
+[ch=24] Epoch 022/150 | lr=4.74e-04 | loss=0.00378 | SIDD Val PSNR=37.35 dB SSIM=0.9008 | best=37.35 | 17.2s *BEST*
+[ch=24] Epoch 023/150 | lr=4.72e-04 | loss=0.00376 | SIDD Val PSNR=37.56 dB SSIM=0.9029 | best=37.56 | 17.3s *BEST*
+[ch=24] Epoch 025/150 | lr=4.67e-04 | loss=0.00375 | SIDD Val PSNR=37.56 dB SSIM=0.9014 | best=37.56 | 17.2s *BEST*
+[ch=24] Epoch 030/150 | lr=4.52e-04 | loss=0.00355 | SIDD Val PSNR=37.55 dB SSIM=0.9015 | best=37.56 | 17.3s
+[ch=24] Epoch 031/150 | lr=4.49e-04 | loss=0.00345 | SIDD Val PSNR=37.65 dB SSIM=0.9010 | best=37.65 | 17.4s *BEST*
+[ch=24] Epoch 035/150 | lr=4.36e-04 | loss=0.00342 | SIDD Val PSNR=37.70 dB SSIM=0.9019 | best=37.70 | 17.2s *BEST*
+[ch=24] Epoch 038/150 | lr=4.25e-04 | loss=0.00339 | SIDD Val PSNR=37.72 dB SSIM=0.9021 | best=37.72 | 17.3s *BEST*
+[ch=24] Epoch 040/150 | lr=4.17e-04 | loss=0.00330 | SIDD Val PSNR=37.77 dB SSIM=0.9036 | best=37.77 | 17.2s *BEST*
+[ch=24] Epoch 049/150 | lr=3.80e-04 | loss=0.00314 | SIDD Val PSNR=37.80 dB SSIM=0.9040 | best=37.80 | 17.2s *BEST*
+[ch=24] Epoch 050/150 | lr=3.75e-04 | loss=0.00319 | SIDD Val PSNR=37.71 dB SSIM=0.9019 | best=37.80 | 17.1s
+[ch=24] Epoch 060/150 | lr=3.28e-04 | loss=0.00307 | SIDD Val PSNR=37.68 dB SSIM=0.9032 | best=37.80 | 17.1s
+[ch=24] Epoch 067/150 | lr=2.92e-04 | loss=0.00299 | SIDD Val PSNR=37.80 dB SSIM=0.9039 | best=37.80 | 17.3s *BEST*
+[ch=24] Epoch 069/150 | lr=2.82e-04 | loss=0.00296 | SIDD Val PSNR=37.86 dB SSIM=0.9039 | best=37.86 | 17.3s *BEST*
+[ch=24] Epoch 070/150 | lr=2.77e-04 | loss=0.00295 | SIDD Val PSNR=37.76 dB SSIM=0.9029 | best=37.86 | 17.3s
+[ch=24] Epoch 080/150 | lr=2.24e-04 | loss=0.00288 | SIDD Val PSNR=37.64 dB SSIM=0.9022 | best=37.86 | 17.3s
+[ch=24] Epoch 090/150 | lr=1.73e-04 | loss=0.00282 | SIDD Val PSNR=37.79 dB SSIM=0.9030 | best=37.86 | 17.2s
+[ch=24] Epoch 095/150 | lr=1.49e-04 | loss=0.00276 | SIDD Val PSNR=37.90 dB SSIM=0.9053 | best=37.90 | 17.3s *BEST*
+[ch=24] Epoch 100/150 | lr=1.26e-04 | loss=0.00275 | SIDD Val PSNR=37.82 dB SSIM=0.9040 | best=37.90 | 17.2s
+[ch=24] Epoch 105/150 | lr=1.04e-04 | loss=0.00273 | SIDD Val PSNR=37.91 dB SSIM=0.9052 | best=37.91 | 17.2s *BEST*
+[ch=24] Epoch 110/150 | lr=8.36e-05 | loss=0.00270 | SIDD Val PSNR=37.88 dB SSIM=0.9047 | best=37.91 | 17.3s
+[ch=24] Epoch 120/150 | lr=4.87e-05 | loss=0.00267 | SIDD Val PSNR=37.89 dB SSIM=0.9045 | best=37.91 | 17.1s
+[ch=24] Epoch 130/150 | lr=2.26e-05 | loss=0.00265 | SIDD Val PSNR=37.86 dB SSIM=0.9043 | best=37.91 | 17.3s
+[ch=24] Epoch 140/150 | lr=6.45e-06 | loss=0.00264 | SIDD Val PSNR=37.86 dB SSIM=0.9042 | best=37.91 | 17.3s
+[ch=24] Epoch 150/150 | lr=1.00e-06 | loss=0.00263 | SIDD Val PSNR=37.85 dB SSIM=0.9041 | best=37.91 | 17.4s
+[ch=24] Training finished. Best SIDD Val PSNR = 37.91 dB
