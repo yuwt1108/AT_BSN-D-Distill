@@ -10,9 +10,20 @@
 
 三个模型处理同一张 288 × 480 的 RGB 图像。点击图片可查看原尺寸 PNG。
 
-| 噪声输入 | AT-BSN (D) · 48 | FastUNet5 · 32 | FastUNet5 · 24 |
-| :---: | :---: | :---: | :---: |
-| ![输入图，密集彩色噪声覆盖建筑](噪声图片/test_03_noisy_0750.png) | ![教师去噪结果](docs/results/test_03_noisy_0750_atbsn_d.png) | ![32 通道学生去噪结果](docs/results/test_03_noisy_0750_ch32.png) | ![24 通道学生去噪结果](docs/results/test_03_noisy_0750_ch24.png) |
+<table width="100%">
+  <tr>
+    <th width="25%" align="center">噪声输入</th>
+    <th width="25%" align="center">AT-BSN (D) · 48</th>
+    <th width="25%" align="center">FastUNet5 · 32</th>
+    <th width="25%" align="center">FastUNet5 · 24</th>
+  </tr>
+  <tr>
+    <td width="25%" align="center" valign="top"><a href="噪声图片/test_03_noisy_0750.png"><img src="噪声图片/test_03_noisy_0750.png" alt="输入图，密集彩色噪声覆盖建筑" width="100%"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/results/test_03_noisy_0750_atbsn_d.png"><img src="docs/results/test_03_noisy_0750_atbsn_d.png" alt="教师去噪结果" width="100%"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/results/test_03_noisy_0750_ch32.png"><img src="docs/results/test_03_noisy_0750_ch32.png" alt="32 通道学生去噪结果" width="100%"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/results/test_03_noisy_0750_ch24.png"><img src="docs/results/test_03_noisy_0750_ch24.png" alt="24 通道学生去噪结果" width="100%"></a></td>
+  </tr>
+</table>
 
 可以对照屋顶斜边、左侧窗框和天空。两个学生的输出很接近，窗框轮廓比教师输出更明显，天空仍有少量色斑。这张示例没有配对的干净图，仅供观察。下表的指标来自独立的 SIDD 验证集。
 
